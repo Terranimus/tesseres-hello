@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tesseres": {
+      "type": "http",
+      "url": "https://tesseres.com/mcp"
+    }
+  }
+}

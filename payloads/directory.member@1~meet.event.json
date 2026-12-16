@@ -1,0 +1,17 @@
+{
+  "identityEvent": {
+    "eventId": "hello-1",
+    "eventType": "membership.created",
+    "sequence": "1",
+    "at": "2026-12-16T00:00:00Z"
+  },
+  "subject": {
+    "sub": "hello@example.com",
+    "orgId": "sample"
+  },
+  "data": {
+    "memVersion": 1,
+    "role": "member",
+    "status": "active"
+  }
+}

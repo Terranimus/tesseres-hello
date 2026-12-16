@@ -1,0 +1,36 @@
+{
+  "id": "directory.member@1~meet",
+  "name": "directory.member@1 → meet",
+  "version": null,
+  "contract": "directory.member@1",
+  "target_app": "meet",
+  "nodes": [
+    {
+      "id": "trigger",
+      "type": "trigger",
+      "config": {
+        "contract": "directory.member@1",
+        "source_apps": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "id": "deliver",
+      "type": "deliver",
+      "config": {
+        "target_app": "meet",
+        "mode": "shadow",
+        "enabled": false,
+        "delivery_mode": "realtime",
+        "realtime_fallback": true
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "trigger",
+      "to": "deliver"
+    }
+  ]
+}

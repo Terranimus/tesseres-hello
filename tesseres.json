@@ -1,0 +1,7 @@
+{
+  "target": "cloud",
+  "profile": "sandbox",
+  "deployProfile": "prod",
+  "flowsDir": "flows",
+  "payloadsDir": "payloads"
+}
